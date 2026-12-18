@@ -1,0 +1,1 @@
+import{E as e,O as t}from"./estado-WNCOIGhH.js";var n=new URL(`marca-BHZAanfh.png`,import.meta.url).href,r=e(),i=n.src??n;function a({className:e}){return(0,r.jsx)(`img`,{src:i,alt:`Prefeitura de ${t}`,width:720,height:495,className:`w-auto shrink-0 ${e}`})}export{a as t};
